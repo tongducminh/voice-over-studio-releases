@@ -1,0 +1,19 @@
+[package]
+name = "mp3-library"
+version = "0.1.0"
+description = "LAME as a library of its own, beside the program, so anyone may replace it"
+edition = "2024"
+license = "LGPL-3.0-only"
+publish = false
+
+[lib]
+name = "vos_mp3"
+crate-type = ["cdylib"]
+
+[dependencies]
+mp3lame-sys = "0.2"
+
+# Published by itself, so it cannot take these from the workspace.
+[lints.clippy]
+correctness = { level = "deny", priority = -1 }
+suspicious = { level = "warn", priority = -1 }
