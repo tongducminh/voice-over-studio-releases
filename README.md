@@ -15,7 +15,7 @@ Lần đầu mở app, bấm tải bộ giọng ngay trong app. Từ đó về s
 
 App chưa mua chứng nhận của Apple và Microsoft, nên máy sẽ hỏi lại một lần. Chỉ làm theo các bước này với tệp tải từ trang trên.
 
-- **Mac:** kéo app vào thư mục Applications rồi mở. Khi máy báo không mở được, bấm Xong, vào Cài đặt hệ thống > Quyền riêng tư & Bảo mật, kéo xuống và bấm Vẫn mở.
+- **Mac:** mở tệp vừa tải, kéo app vào thư mục Applications rồi mở. Khi máy báo không mở được, bấm Xong, vào Cài đặt hệ thống > Quyền riêng tư & Bảo mật, kéo xuống và bấm Vẫn mở. Trong cửa sổ cài đặt có tệp hướng dẫn ghi từng bước.
 - **Windows:** khi hiện bảng xanh "Windows protected your PC", bấm More info rồi Run anyway.
 
 ## Khi dùng giọng
