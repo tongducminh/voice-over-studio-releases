@@ -36,6 +36,10 @@ omnivoice.cpp, by ServeurpersoCom - https://github.com/ServeurpersoCom/omnivoice
   MIT License. Reads with close voices. It contains ggml (https://github.com/ggml-org/ggml, MIT License). It is a
   library of its own beside the program (libomnivoice.dylib on a Mac, omnivoice.dll on Windows).
 
+tinyasr, by Telegram - https://github.com/dkaraush/tinyasr
+  Apache License 2.0. Writes down the words of a sample. crates/tinyasr is a copy of its Rust code without the
+  parts that are not used here; crates/tinyasr/README.md tells which version and what was changed.
+
 Symphonia - https://github.com/pdeljanov/Symphonia
   Mozilla Public License 2.0. Opens sound files.
 
@@ -60,6 +64,13 @@ MOSS Audio Tokenizer Nano, by OpenMOSS - https://huggingface.co/OpenMOSS-Team/MO
 
 OmniVoice, in the GGUF files of Serveurperso - https://huggingface.co/Serveurperso/OmniVoice-GGUF
   Creative Commons Attribution-NonCommercial 4.0. Close voices. What they read must not be used to make money.
+
+TinyASR models, by Telegram - https://huggingface.co/TelegramMessenger/TinyASR
+  Apache License 2.0. Write down the words of a sample. They were trained mostly on YODAS v3
+  (https://huggingface.co/datasets/espnet/yodas3, Creative Commons Attribution 3.0).
+
+Silero VAD, by the Silero Team - https://github.com/snakers4/silero-vad
+  MIT License. Tells where someone speaks. It comes with the TinyASR models.
 
 Kokoro-82M, by hexgrad - https://huggingface.co/hexgrad/Kokoro-82M
   Apache License 2.0. Files from onnx-community/Kokoro-82M-v1.0-ONNX.
@@ -110,6 +121,7 @@ hound 3.5.1 (Apache-2.0), https://github.com/ruuda/hound
 safetensors 0.6.2 (Apache-2.0), https://github.com/huggingface/safetensors
 sea-g2p-rs 0.13.0 (Apache-2.0), https://crates.io/crates/sea-g2p-rs
 spm_precompiled 0.1.4 (Apache-2.0), https://github.com/huggingface/spm_precompiled
+tinyasr (Apache-2.0), https://github.com/dkaraush/tinyasr
 tokenizers 0.21.4 (Apache-2.0), https://github.com/huggingface/tokenizers
 ----------------------------------------------------------------------------------------------------
 
