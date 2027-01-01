@@ -46,9 +46,6 @@ Symphonia - https://github.com/pdeljanov/Symphonia
 Phosphor Icons - https://phosphoricons.com
   MIT License.
 
-Bricolage Grotesque, by the Bricolage Grotesque Project Authors - https://github.com/ateliertriay/bricolage
-  SIL Open Font License 1.1.
-
 Tauri and the other Rust and JavaScript packages are listed with their licences in third-party-licenses.txt, which
 comes with the program.
 
@@ -13779,7 +13776,6 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 ====================================================================================================
-quick-xml 0.38.4 (MIT), https://github.com/tafia/quick-xml
 quick-xml 0.42.0 (MIT), https://github.com/tafia/quick-xml
 ----------------------------------------------------------------------------------------------------
 
