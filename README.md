@@ -8,7 +8,7 @@ App máy tính đọc kịch bản video thành giọng thuyết minh. / A deskt
 
 ## Tiếng Việt
 
-Dán chữ hoặc mở tệp Word, TXT, Markdown, SRT, chọn giọng, rồi xuất ra WAV hoặc MP3 kèm phụ đề. Có giọng miền Bắc, miền Nam và tiếng Anh, chạy ngay trên máy bạn.
+Dán chữ hoặc mở tệp Word, TXT, Markdown, SRT, chọn giọng, rồi xuất ra WAV hoặc MP3 kèm phụ đề. Chưa có kịch bản thì đưa bản ghi, video vào hoặc nói vào micro, app chép lời thành kịch bản. Có giọng miền Bắc, miền Nam và tiếng Anh, chạy ngay trên máy bạn.
 
 | Máy của bạn | Tệp cần tải |
 |---|---|
@@ -48,7 +48,7 @@ Chỉ làm một lần khi cài lần đầu. Chỉ làm theo các bước này 
 App dẫn bạn qua năm bước, bước nào cũng để sau được: chọn ngôn ngữ, tải giọng đọc, chọn nơi lưu tệp xuất ra, bật thông báo và kết nối dịch vụ AI. Bước cuối không bắt buộc, gồm hai việc riêng: AI hỗ trợ viết kịch bản (sửa chữ, viết lại) và AI lồng tiếng (thêm giọng đọc). Sau đó app chỉ vào từng nút để bạn làm kịch bản đầu tiên. Muốn xem lại, mở menu **Trợ giúp > Thiết lập ban đầu**.
 
 - **Nên tải gì:** làm video tiếng Việt thì tải bộ giọng tiếng Việt, khoảng 400 MB. Làm video tiếng Anh thì tải bộ Kokoro, khoảng 330 MB. Tải một lần, sau đó đọc được cả khi không có mạng. Trong lúc tải bạn cứ dùng app: tiến độ hiện ở mục **Đang tải**, cột ngoài cùng bên trái. Tắt app giữa chừng thì lần mở sau app tải tiếp.
-- **Khi máy hỏi quyền:** macOS có thể hỏi quyền gửi thông báo, vào thư mục bạn chọn để lưu tệp, hoặc dùng micro khi bạn thu mẫu giọng. Bấm **Allow** (Cho phép).
+- **Khi máy hỏi quyền:** macOS có thể hỏi quyền gửi thông báo, vào thư mục bạn chọn để lưu tệp, hoặc dùng micro khi bạn thu mẫu giọng hay thu lời nói để chép thành kịch bản. Bấm **Allow** (Cho phép).
 - **Bản mới:** app tự xem mỗi ngày và chỉ cài khi bạn bấm cập nhật.
 
 ### Khi dùng giọng
@@ -58,7 +58,7 @@ App dẫn bạn qua năm bước, bước nào cũng để sau được: chọn 
 
 ## English
 
-Paste text or open a Word, TXT, Markdown or SRT file, choose a voice, and export WAV or MP3 with subtitles. Northern and southern Vietnamese voices and English voices run right on your computer.
+Paste text or open a Word, TXT, Markdown or SRT file, choose a voice, and export WAV or MP3 with subtitles. No script yet? Add a recording or video, or speak into the microphone, and the app turns it into one. Northern and southern Vietnamese voices and English voices run right on your computer.
 
 | Your computer | File to download |
 |---|---|
@@ -98,7 +98,7 @@ You only do this for the first install. Follow these steps only for files downlo
 The app takes you through five steps, and you can leave any of them for later: language, voices, where exports go, notifications and AI services. The last one is optional and covers two separate jobs: AI scriptwriting (fixing and rewriting text) and AI voice-over (more voices). Then it points at each button you need for your first script. To see this again, choose **Help > Getting Started**.
 
 - **What to download:** the Vietnamese voices (about 400 MB) for videos in Vietnamese, or Kokoro (about 330 MB) for videos in English. Each downloads once and then works offline. Keep using the app meanwhile: the progress is under **Downloads** in the bar on the far left. If you quit, the rest downloads the next time you open the app.
-- **When macOS asks for permission:** it may ask about notifications, the folder you chose for exports, or the microphone when you record a voice sample. Click **Allow**.
+- **When macOS asks for permission:** it may ask about notifications, the folder you chose for exports, or the microphone when you record a voice sample or speak a script. Click **Allow**.
 - **New versions:** the app checks every day and installs one only when you click to update.
 
 ### Using voices
